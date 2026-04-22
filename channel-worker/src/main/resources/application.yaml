@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: Channel_Worker
